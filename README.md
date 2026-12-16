@@ -13,8 +13,8 @@ https://flightmapworld.com/mcp
 - **Free and public.** No account, no API key.
 - **Remote.** Nothing to install: paste the address into your client.
 - **Read-only.** Four tools that look things up and change nothing.
-- **Worldwide.** About 10,000 airports, 60,000 routes with fares, and the
-  airlines seen flying each nonstop route.
+- **Worldwide.** About 10,000 airports, 95,000 routes with fares, and about
+  54,000 nonstop routes flown by more than 750 airlines, refreshed every day.
 
 More about the server: [flightmapworld.com/mcp](https://flightmapworld.com/mcp).
 
@@ -93,7 +93,7 @@ This is the form the Claude Desktop settings file
 | `search_airports` | Airports by city, airport name, country or IATA code. Gives the code the other tools need. | `query`, `limit` (optional) |
 | `get_route` | One route in full: nonstop or not, the airlines, flight time, distance, the cheapest dates with their fares, the lowest fare per month, and where fares with stops change planes. | `origin`, `destination`, `month` (optional, `YYYY-MM`) |
 | `list_destinations` | Where you can fly from an airport, cheapest first, with the fare, the number of stops, the airline and the flight time. | `origin`, `nonstop_only`, `max_price_usd`, `country`, `limit` (all optional but `origin`) |
-| `find_connections` | Ways to get between two airports with one or two stops, leg by leg: where to change, the airlines, flight time and lowest fare of each leg. | `origin`, `destination`, `max_stops` (optional) |
+| `find_connections` | Ways to get between two airports with one or two stops, leg by leg: where to change, the airlines, flight time and lowest fare of each leg. The legs are separate tickets. | `origin`, `destination`, `max_stops` (optional) |
 
 Airports are given as three-letter IATA codes (`OTP`, `LHR`, `JFK`). Fares are
 in US dollars.
@@ -190,9 +190,12 @@ curl -s https://flightmapworld.com/mcp \
 ## More from FlightMapWorld
 
 - [Interactive flight route map](https://flightmapworld.com/map)
+- [Live flight search](https://flightmapworld.com/search) with today's prices
 - [Connection finder](https://flightmapworld.com/connections): routings with stops, drawn on a map
+- [Meet in the middle](https://flightmapworld.com/meet): where two people flying from different cities can meet
 - [Flight deals](https://flightmapworld.com/deals)
 - [Newly seen routes](https://flightmapworld.com/new-routes)
+- [Travel blog](https://flightmapworld.com/blog): trips priced in full, the best time to visit, aviation news
 
 ## Listed on
 
