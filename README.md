@@ -197,11 +197,18 @@ curl -s https://flightmapworld.com/mcp \
 - [Newly seen routes](https://flightmapworld.com/new-routes)
 - [Travel blog](https://flightmapworld.com/blog): trips priced in full, the best time to visit, aviation news
 
+## Try it on Glama
+
+[![nocodeno/flightmapworld-mcp MCP server](https://glama.ai/mcp/servers/nocodeno/flightmapworld-mcp/badges/card.svg)](https://glama.ai/mcp/servers/nocodeno/flightmapworld-mcp)
+
+The [Glama listing](https://glama.ai/mcp/servers/nocodeno/flightmapworld-mcp) lets you browse the server's tools and check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you connect it.
+
 ## Listed on
 
 [![FlightMapWorld - Listed on Claude AI Directory](https://www.claudeai.directory/badge/flightmapworld)](https://www.claudeai.directory/launches/flightmapworld)
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=flightmapworld): `com.flightmapworld/flights`
+- [Glama](https://glama.ai/mcp/servers/nocodeno/flightmapworld-mcp)
 
 ## License
 
